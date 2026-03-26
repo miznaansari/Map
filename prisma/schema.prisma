@@ -1,7 +1,6 @@
-  generator client {
-    provider = "prisma-client"
-    output   = "../generated/prisma"
-  }
+generator client {
+  provider = "prisma-client-js"
+}
 
   datasource db {
     provider = "mysql"
@@ -560,3 +559,4 @@ model cafe_list {
   lng       Float
   createdAt DateTime @default(now())
 }
+
